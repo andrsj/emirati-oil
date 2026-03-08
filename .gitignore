@@ -1,0 +1,7 @@
+# Binaries
+/build/
+*.exe
+
+# macOS
+.DS_Store
+._*
